@@ -8,7 +8,7 @@ final class TokenParserImpl: TokenParser {
     
     func parse(tokenInfo: String) -> (token: String, expires: TimeInterval, info: [String: String])? {
         var token: String?
-        var expires: TimeInterval?
+        var expires: TimeInterval? = 0
         var info = [String: String]()
         
         let components = tokenInfo.components(separatedBy: "&")
